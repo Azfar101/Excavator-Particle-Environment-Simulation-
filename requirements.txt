@@ -1,0 +1,14 @@
+# Core simulation + RL environment
+numpy>=1.24,<3
+numba>=0.61          # CPU JIT (and CUDA kernels); >=0.61 for NumPy 2.x support
+pygame>=2.5          # rendering (human window + rgb_array frames)
+gymnasium>=0.29      # RL environment API
+
+# Optional, for the GPU path:
+#   a CUDA-capable GPU + matching CUDA toolkit (auto-detected; falls back to CPU)
+
+# Optional, for train_example.py's PPO demo:
+#   pip install stable-baselines3
+
+# Optional, for running the test suite:
+#   pip install pytest
